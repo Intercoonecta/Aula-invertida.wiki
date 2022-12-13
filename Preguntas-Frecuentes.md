@@ -24,21 +24,20 @@ Esta página enumera algunas de las preguntas más frecuentes que han surgido de
   </p>
   </details>
 
-* 
-Aclarado todo entonces, tal vez se me confunde un poco la relación entre todas las aplicaciones y programas (JupyterLab, jupyter notebook, CONDA, miniconda, anaconda) por no haberlo trabajado antes. La instalación del Jupyter lab la hice según lo que está cargado aquí https://github.com/Intercoonecta/Aula-invertida/blob/main/Intro%20a%20Jupyter/instalacion-jlab-conda.md , aunque en la sección "Crear entorno conda para JupyterLab" que dice "En la terminal donde instalaste miniconnda, corre este comando de conda create para crear el entorno: conda create --yes -n jupyterlab -c conda-forge python=3.10 jupyterlab jupyterlab-language-pack-es-ES nb_conda_kernels pandas matplotlib-base", puse ese comando en la ventana de "Anaconda Powershell Prompt", calculo que esa era la terminal que se mencionaba antes.
-Imagen de Denisse Fierro Arcos
-En respuesta a Jesica Paz
-Re: dudas plataforma y activación de librería
-de [Denisse Fierro Arcos](https://intercoonectaaulavirtual.aecid.es/user/view.php?id=14997&course=727) - jueves, 1 de diciembre de 2022, 03:18
-Abajo incluyo algo de información sobre la relación de las aplicaciones que usamos aquí:
-- Conda: es un administrador de librerías de Python y otros lenguajes de programación. Tiene más de 7000 librerías disponibles. También ayuda a crear y administrar entornos de trabajo (algo similar a una carpeta que contiene todos los archivos relacionados a un proyecto en específicos, desde los paquetes usados, el código que desarrollas y cualquier archivo producido por tu código).
-- Anaconda: es una manera de distribuir Python y R, así como librerías enfocadas en análisis de datos y machine learning. Anaconda viene con aproximadamente 150 librerías e incluye a Conda (administrador de paquetes).
-- Miniconda: es una versión más pequeña de Anaconda. Viene con Python o R, Conda, pero con menos librerías que Anaconda.
-- Jupyter Notebook: es una plataforma que permite desarrollar código de manera interactiva. Pemite no solo incluir código, pero también texto que explique cada sección de código.
-- JupyterLab: es una versión mejorada de Jupyter Notebook porque te permite usar varios lenguajes de programación, incluyendo Python, R y Julia.
-Espero que esta explicación corta ayuda a entender mejor la relación entre todas las herramientas que estamos utilizando en este taller.
-
-https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16615
+* <details>
+  <summary> Cual es la relación entre todas las aplicaciones y programas (JupyterLab, jupyter notebook, CONDA, miniconda, anaconda) ? </summary>
+  <p>
+  
+  Información sobre la relación entre todas las herramientas que se utilizan en este taller:
+  * Conda: es un administrador de librerías de Python y otros lenguajes de programación. Tiene más de 7000 librerías disponibles. También ayuda a crear y administrar entornos de trabajo (algo similar a una carpeta que contiene todos los archivos relacionados a un proyecto en específicos, desde los paquetes usados, el código que desarrollas y cualquier archivo producido por tu código).
+  * Anaconda: es una manera de distribuir Python y R, así como librerías enfocadas en análisis de datos y machine learning. Anaconda viene con aproximadamente 150 librerías e incluye a Conda (administrador de paquetes).
+  * Miniconda: es una versión más pequeña de Anaconda. Viene con Python o R, Conda, pero con menos librerías que Anaconda.
+  * Jupyter Notebook: es una plataforma que permite desarrollar código de manera interactiva. Pemite no solo incluir código, pero también texto que explique cada sección de código.
+  * JupyterLab: es una versión mejorada de Jupyter Notebook porque te permite usar varios lenguajes de programación, incluyendo Python, R y Julia.
+  
+  [Fuente](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16615) 
+  </p>
+  </details>
 
 ### R
 
