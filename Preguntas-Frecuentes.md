@@ -7,25 +7,7 @@ Esta página enumera algunas de las preguntas más frecuentes que han surgido de
 ### Jupyter
 
 * <details>
-  <summary> Pregunta ? </summary>
-  <p>
-  Respuesta
-  
-  [Fuente](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16710) 
-  </p>
-  </details>
-
-* <details>
-  <summary> Pregunta ? </summary>
-  <p>
-  Respuesta
-  
-  [Fuente](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16616) 
-  </p>
-  </details>
-
-* <details>
-  <summary> Cual es la relación entre todas las aplicaciones y programas (JupyterLab, jupyter notebook, CONDA, miniconda, anaconda) ? </summary>
+  <summary> ¿Cuál es la relación entre todas las aplicaciones y programas (JupyterLab, jupyter notebook, CONDA, miniconda, anaconda) ? </summary>
   <p>
   
   Información sobre la relación entre todas las herramientas que se utilizan en este taller:
@@ -36,6 +18,28 @@ Esta página enumera algunas de las preguntas más frecuentes que han surgido de
   * JupyterLab: es una versión mejorada de Jupyter Notebook porque te permite usar varios lenguajes de programación, incluyendo Python, R y Julia.
   
   [Fuente](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16615) 
+  </p>
+  </details>
+
+* <details>
+  <summary> ¿Hay que volver a correr el proceso de instalación o de llamado a jupyter desde la terminal nuevamente luego de cerrar y abrir la computadora? </summary>
+  <p>
+
+  No es necesario volver a instalar Jupyter, simplemente se debe "abrir" el programa nuevamente, de la misma manera en que se haría con un documento de Word, por ejemplo. Para iniciar Jupyter se usa la terminal, y hay que asegurarse de estar en el directorio en el que se quiera trabajar y luego escribir "jupyter lab". Si Jupyter está instalado en un ambiente en particular, entonces se debe activar el ambiente donde se tenga jupyter instalado.
+
+  Ver la sección "Lanzar Jupyter" en este [tutorial](https://github.com/Intercoonecta/Aula-invertida/blob/main/Intro-a-Jupyter/jupyter-tutorial.md)
+
+  [Fuente](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16710) 
+  </p>
+  </details>
+
+* <details>
+  <summary> ¿Cómo se puede cambiar el directorio de trabajo desde miniconda3? </summary>
+  <p>
+  
+  Miniconda es usada para crear entornos de Python. Generalmente se interactúa con miniconda (más bien, conda) en la terminal. En la terminal, para cambiar de directorios se utiliza el comando "cd", como se puede ver [aquí](https://github.com/Intercoonecta/Aula-invertida/blob/main/Intro%20a%20Jupyter/jupyter-tutorial.md#lanzar-jupyterlab)
+  
+  [Fuente](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16616) 
   </p>
   </details>
 
