@@ -12,12 +12,9 @@ Esta página enumera algunas de las preguntas más frecuentes que han surgido de
 
 * <details>
   <summary> En la sección 8 de Análisis de datos, al escribir el comando para guardar el gráfico no me lo permite, y me devuelve un error que dice: "can only copy from 'windows' devices”. El comando que estoy usando es el siguiente:
-```R
-savePlot(filename="Figura_1.png", type="png")
-``` </summary>
+`savePlot(filename="Figura_1.png", type="png")`</summary>
   <p>
   Generar la figura en una ventana independiente (de RStudio). Esto se puede hacer con window() o X11() en windows (quartz() en MACOS) antes de enviar el código para crear la figura. Ahí debe funcionar `savePlot()`.
-  
   </p>
   </details>
 
