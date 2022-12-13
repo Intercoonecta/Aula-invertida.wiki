@@ -68,8 +68,6 @@ Esta página enumera algunas de las preguntas más frecuentes que han surgido de
   <summary> Donde puedo encontrar el archivo ERA5_Coarse.nc? </summary>
   <p>
   
-  _Ejemplos introducir codigo en respuestas_  
-
   El archivo de netcdf ERA5_Coarse.nc ya ha sido agregado al [repositorio Github](https://github.com/Intercoonecta/Aula-invertida/tree/main/Intro-a-Python).  Se puede bajar directamente en este [enlace](https://github.com/Intercoonecta/Aula-invertida/raw/main/Intro-a-Python/ERA5_Coarse.nc).  El archivo ahora disponible en el repositorio es muchísimo más ligero que el original de 784 MB. Es apenas de 20 MB. Luego de bajarlo, pónganlo en la misma carpeta "Intro a Python" del tutorial de Python, junto a los notebooks.
 
   [Fuente 1](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16617) 
