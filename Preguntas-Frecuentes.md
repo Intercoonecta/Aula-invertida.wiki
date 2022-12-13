@@ -102,7 +102,7 @@ https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16615
   * En "Search Packages" se busca netCDF4 y se selecciona para instalar
   * Después de eso se reinicia Jupyter y listo. 
   
-  
+  <br>
   Así se puede instalar cualquier librería que no este instalada en miniconda. Anaconda es mucho más pesado pero ya están estas librerías instaladas automáticamente.
 
   [Fuente](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16615)
