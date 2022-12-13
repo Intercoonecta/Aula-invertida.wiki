@@ -6,7 +6,23 @@ Esta página enumera algunas de las preguntas más frecuentes que han surgido de
 
 ### Jupyter
 
-### Github
+* <details>
+  <summary> Pregunta ? </summary>
+  <p>
+  Respuesta
+  
+  [Fuente](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16710) 
+  </p>
+  </details>
+
+* <details>
+  <summary> Pregunta ? </summary>
+  <p>
+  Respuesta
+  
+  [Fuente](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16616) 
+  </p>
+  </details>
 
 ### R
 
@@ -19,7 +35,49 @@ Esta página enumera algunas de las preguntas más frecuentes que han surgido de
   </p>
   </details>
 
+* <details>
+  <summary> Pregunta ? </summary>
+  <p>
+  Respuesta
+  
+  [Fuente](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16684) 
+  </p>
+  </details>
+
+* <details>
+  <summary> Pregunta ? </summary>
+  <p>
+  Respuesta
+  
+  [Fuente](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16598) 
+  </p>
+  </details>
+
+* <details>
+  <summary> Pregunta ? </summary>
+  <p>
+  Respuesta
+  
+  [Fuente](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16599) 
+  </p>
+  </details>
+
 ### Python
+
+* <details>
+  <summary> Donde puedo encontrar el archivo ERA5_Coarse.nc? </summary>
+  <p>
+  
+  _Ejemplos introducir codigo en respuestas_  
+
+  El archivo de netcdf ERA5_Coarse.nc ya ha sido agregado al [repositorio Github](https://github.com/Intercoonecta/Aula-invertida/tree/main/Intro-a-Python).  Se puede bajar directamente en este [enlace](https://github.com/Intercoonecta/Aula-invertida/raw/main/Intro-a-Python/ERA5_Coarse.nc).  El archivo ahora disponible en el repositorio es muchísimo más ligero que el original de 784 MB. Es apenas de 20 MB. Luego de bajarlo, pónganlo en la misma carpeta "Intro a Python" del tutorial de Python, junto a los notebooks.
+
+  [Fuente 1](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16617) 
+  [Fuente 2](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16615) 
+  </p>
+  </details>
+
+### Github
 
 * <details>
   <summary> Pregunta ? </summary>
