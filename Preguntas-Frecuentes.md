@@ -2,8 +2,6 @@ Bienvenidos y bienvenidas a la wiki del Aula-invertida!
 
 Esta página enumera algunas de las preguntas más frecuentes que han surgido desde el lanzamiento del Aula Invertida. Esto incluye preguntas sobre conda, Jupyter, github, R y python. 
 
-### Conda
-
 ### Jupyter
 
 * <details>
