@@ -44,29 +44,27 @@ Esta página enumera algunas de las preguntas más frecuentes que han surgido de
 ### R
 
 * <details>
-  <summary> En la sección 8 de Análisis de datos, al escribir el comando para guardar el gráfico no me lo permite, y me devuelve un error que dice: "can only copy from 'windows' devices”. El comando que estoy usando es el siguiente: `savePlot(filename="Figura_1.png", type="png")` </summary>
+  <summary> ¿A que se debe el error al graficar los datos con plot (): _Error in plot.new() : figure margins too large_ ? </summary>
   <p>
+  El mensaje: _Error in plot.new() : figure margins too large_ típicamente sale cuando el área de la pestaña donde está plot en RStudio es muy pequeña. Prueba a hacerla más grande o bien independiente (con x11() o windows()). Otra opción es con: _x11(); image(as.matrix(pron_file))_
 
-  Generar la figura en una ventana independiente (de RStudio). Esto se puede hacer con window() o X11() en windows (quartz() en MACOS) antes de enviar el código para crear la figura. Ahí debe funcionar `savePlot()`.
-
-  [Fuente](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16687) 
-  </p>
-  </details>
-
-* <details>
-  <summary> Pregunta ? </summary>
-  <p>
-  Respuesta
-  
   [Fuente](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16684) 
   </p>
   </details>
 
 * <details>
-  <summary> Pregunta ? </summary>
+  <summary> ¿Cómo se diferencian "integer" y "numeric"? </summary>
   <p>
-  Respuesta
   
+  "integer" significa que el vector tiene solo números enteros, mientras que cuando la clase reporta "numeric" seguramente tendrá valores decimales. Se puede comprobar usando las siguientes líneas de código:
+   ``` 
+   w <- 1:6
+   class(w)
+   typeof(w)
+   z <- c(w, 2.1)
+   class(z)
+   typeof(z)
+   ``` 
   [Fuente](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16598) 
   </p>
   </details>
@@ -77,6 +75,16 @@ Esta página enumera algunas de las preguntas más frecuentes que han surgido de
   Respuesta
   
   [Fuente](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16599) 
+  </p>
+  </details>
+
+* <details>
+  <summary> En la sección 8 de Análisis de datos, al escribir el comando para guardar el gráfico no me lo permite, y me devuelve un error que dice: "can only copy from 'windows' devices”. El comando que estoy usando es el siguiente: `savePlot(filename="Figura_1.png", type="png")` </summary>
+  <p>
+
+  Generar la figura en una ventana independiente (de RStudio). Esto se puede hacer con window() o X11() en windows (quartz() en MACOS) antes de enviar el código para crear la figura. Ahí debe funcionar `savePlot()`.
+
+  [Fuente](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16687) 
   </p>
   </details>
 
