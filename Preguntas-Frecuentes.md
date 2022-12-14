@@ -95,8 +95,9 @@ El problema es que la función tapply() requiere un factor, y un objeto POSIXct 
   </p>
   </details>
 
+####   Preguntas relacionadas con el [Tema 8](https://github.com/Intercoonecta/Aula-invertida/blob/main/Intro-a-R/08-Analisis.md)
+
 * <details>
-  Preguntas relacionadas con el [Tema 8](https://github.com/Intercoonecta/Aula-invertida/blob/main/Intro-a-R/08-Analisis.md)
   <summary> ¿Por qué devuelve un error el comando para guardar el gráfico? </summary>
   <p>
 
