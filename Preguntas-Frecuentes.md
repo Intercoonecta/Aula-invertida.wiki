@@ -96,7 +96,8 @@ El problema es que la función tapply() requiere un factor, y un objeto POSIXct 
   </details>
 
 * <details>
-  <summary> Pregunta relacionada al [Tema 8](https://github.com/Intercoonecta/Aula-invertida/blob/main/Intro-a-R/08-Analisis.md) ¿Por qué devuelve un error el comando para guardar el gráfico? </summary>
+  Preguntas relacionadas con el [Tema 8](https://github.com/Intercoonecta/Aula-invertida/blob/main/Intro-a-R/08-Analisis.md)
+  <summary> ¿Por qué devuelve un error el comando para guardar el gráfico? </summary>
   <p>
 
   Al usar el comando : `savePlot(filename="Figura_1.png", type="png")`, aparece el error: _can only copy from 'windows' devices_
