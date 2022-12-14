@@ -2,7 +2,7 @@ Bienvenidos y bienvenidas a la wiki del Aula-invertida!
 
 Esta página enumera algunas de las preguntas más frecuentes que han surgido desde el lanzamiento del Aula Invertida. Esto incluye preguntas sobre conda, Jupyter, github, R y python. 
 
-# Jupyter
+### Jupyter
 
 * <details>
   <summary> ¿Cuál es la relación entre todas las aplicaciones y programas (JupyterLab, jupyter notebook, CONDA, miniconda, anaconda) ? </summary>
@@ -41,7 +41,7 @@ Esta página enumera algunas de las preguntas más frecuentes que han surgido de
   </p>
   </details>
 
-# R
+### R
 
 * <details>
   <summary> ¿A que se debe el error al graficar los datos con plot (): _Error in plot.new() : figure margins too large_ ? </summary>
@@ -70,7 +70,7 @@ Esta página enumera algunas de las preguntas más frecuentes que han surgido de
   </details>
 
 
-##   Preguntas relacionadas con el [Tema 8](https://github.com/Intercoonecta/Aula-invertida/blob/main/Intro-a-R/08-Analisis.md)
+####   Preguntas relacionadas con el [Tema 8](https://github.com/Intercoonecta/Aula-invertida/blob/main/Intro-a-R/08-Analisis.md)
 
 * <details>
   <summary> Cuando se quiere determinar el min, max y mean de temperatura se acomodan las fechas para que sea diario. ¿Por qué se usa la función `strptime` y por qué luego hay que pasarlo a character? </summary>
@@ -93,7 +93,7 @@ Esta página enumera algunas de las preguntas más frecuentes que han surgido de
   </p>
   </details>
 
-# Python
+### Python
 
 * <details>
   <summary> Donde puedo encontrar el archivo ERA5_Coarse.nc? </summary>
@@ -124,7 +124,7 @@ Esta página enumera algunas de las preguntas más frecuentes que han surgido de
   </p>
   </details>
 
-# Github
+### Github
 
 
   
