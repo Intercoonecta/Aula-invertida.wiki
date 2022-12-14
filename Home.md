@@ -1,1 +1,1 @@
-Welcome to the Aula-invertida wiki!
+Bienvenidos y bienvenidas a la wiki del Aula-invertida!
