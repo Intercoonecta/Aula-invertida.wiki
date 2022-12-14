@@ -69,33 +69,17 @@ Esta página enumera algunas de las preguntas más frecuentes que han surgido de
   </p>
   </details>
 
+
+####   Preguntas relacionadas con el [Tema 8](https://github.com/Intercoonecta/Aula-invertida/blob/main/Intro-a-R/08-Analisis.md)
+
 * <details>
-  <summary> Pregunta ? </summary>
+  <summary> Cuando se quiere determinar el min, max y mean de temperatura se acomodan las fechas para que sea diario. ¿Por qué se usa la función `strptime` y por qué luego hay que pasarlo a character? </summary>
   <p>
+  La función `strptime()` convierte texto a fecha (prueba a hacer `class(fecha)`). Ese vector podría usarse en un gráfico, por ejemplo, para ver en el eje x la fecha correspondiente. El problema es que la función `tapply()` requiere un factor, y un objeto POSIXct (POSIXlt) no puede forzarse a factor, por eso la convertimos a texto. (Además se ve más bonita, porque en la conversión le añadió ceros a los días y meses < 10. 
 
-
-onsulta tema 8_ análisis
-de [Jesica Paz](https://intercoonectaaulavirtual.aecid.es/user/view.php?id=14803&course=727) - lunes, 28 de noviembre de 2022, 20:19
-Número de respuestas: 2
-Hola, tengo una consulta. Cuando se quiere determinar el min, max y mean de temperatura se acomodan las fechas para que sea diario, lo que no entiendo es qué se estaría haciendo con la función strptime y por qué luego hay que pasarlo a character.
-
-Gracias.
-
-Imagen de Héctor Villalobos
-En respuesta a Jesica Paz
-Re: consulta tema 8_ análisis
-de [Héctor Villalobos](https://intercoonectaaulavirtual.aecid.es/user/view.php?id=14989&course=727) - martes, 29 de noviembre de 2022, 00:01
-Hola Jesica.
-La función strptime() convierte texto a fecha (prueba a hacer "class(fecha)"). Ese vector podría usarse en un gráfico, por ejemplo, para ver en el eje x la fecha correspondiente...
-El problema es que la función tapply() requiere un factor, y un objeto POSIXct (POSIXlt) no puede forzarse a factor, por eso la convertimos a texto. (Además se ve más bonita, porque en la conversión le añadió ceros a los días y meses < 10. Espero la respuesta sea clara.
-
-
-  
   [Fuente](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16599) 
   </p>
   </details>
-
-####   Preguntas relacionadas con el [Tema 8](https://github.com/Intercoonecta/Aula-invertida/blob/main/Intro-a-R/08-Analisis.md)
 
 * <details>
   <summary> ¿Por qué devuelve un error el comando para guardar el gráfico? </summary>
