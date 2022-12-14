@@ -72,17 +72,36 @@ Esta página enumera algunas de las preguntas más frecuentes que han surgido de
 * <details>
   <summary> Pregunta ? </summary>
   <p>
-  Respuesta
+
+
+onsulta tema 8_ análisis
+de [Jesica Paz](https://intercoonectaaulavirtual.aecid.es/user/view.php?id=14803&course=727) - lunes, 28 de noviembre de 2022, 20:19
+Número de respuestas: 2
+Hola, tengo una consulta. Cuando se quiere determinar el min, max y mean de temperatura se acomodan las fechas para que sea diario, lo que no entiendo es qué se estaría haciendo con la función strptime y por qué luego hay que pasarlo a character.
+
+Gracias.
+
+Imagen de Héctor Villalobos
+En respuesta a Jesica Paz
+Re: consulta tema 8_ análisis
+de [Héctor Villalobos](https://intercoonectaaulavirtual.aecid.es/user/view.php?id=14989&course=727) - martes, 29 de noviembre de 2022, 00:01
+Hola Jesica.
+La función strptime() convierte texto a fecha (prueba a hacer "class(fecha)"). Ese vector podría usarse en un gráfico, por ejemplo, para ver en el eje x la fecha correspondiente...
+El problema es que la función tapply() requiere un factor, y un objeto POSIXct (POSIXlt) no puede forzarse a factor, por eso la convertimos a texto. (Además se ve más bonita, porque en la conversión le añadió ceros a los días y meses < 10. Espero la respuesta sea clara.
+
+
   
   [Fuente](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16599) 
   </p>
   </details>
 
 * <details>
-  <summary> En la sección 8 de Análisis de datos, al escribir el comando para guardar el gráfico no me lo permite, y me devuelve un error que dice: "can only copy from 'windows' devices”. El comando que estoy usando es el siguiente: `savePlot(filename="Figura_1.png", type="png")` </summary>
+  <summary> Pregunta relacionada al [Tema 8](https://github.com/Intercoonecta/Aula-invertida/blob/main/Intro-a-R/08-Analisis.md) ¿Por qué devuelve un error el comando para guardar el gráfico? </summary>
   <p>
 
-  Generar la figura en una ventana independiente (de RStudio). Esto se puede hacer con window() o X11() en windows (quartz() en MACOS) antes de enviar el código para crear la figura. Ahí debe funcionar `savePlot()`.
+  Al usar el comando : `savePlot(filename="Figura_1.png", type="png")`, aparece el error: _can only copy from 'windows' devices_
+
+  Intentar generar la figura en una ventana independiente (de RStudio). Esto se puede hacer con window() o X11() en windows (quartz() en MACOS) antes de enviar el código para crear la figura. Ahí debe funcionar `savePlot()`.
 
   [Fuente](https://intercoonectaaulavirtual.aecid.es/mod/forum/discuss.php?d=16687) 
   </p>
