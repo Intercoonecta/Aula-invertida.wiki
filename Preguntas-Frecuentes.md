@@ -114,9 +114,9 @@ Esta página enumera algunas de las preguntas más frecuentes que han surgido de
 ### Github
 
 * <details>
-  <summary> Pregunta ? </summary>
+#  <summary> Pregunta ? </summary>
   <p>
-  Respuesta
+#  Respuesta
   
   _Ejemplos introducir codigo en respuestas_  
   
